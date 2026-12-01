@@ -11,81 +11,12 @@
   margin: 8px 0 20px;
 }
 
-.lista-antibiotici {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 20px;
-}
-
-.antibiotico-item {
-  font: inherit;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 2px;
-  padding: 8px 12px;
-  border-radius: 8px;
-  border: 1px solid var(--border-strong);
-  background: var(--surface-2);
-  color: var(--text);
-  cursor: pointer;
-  text-align: left;
-}
-
-.antibiotico-item.selezionato {
-  border-color: var(--accent-border);
-  background: var(--accent-soft);
-  color: var(--accent-text);
-}
-
 .antibiotico-indicazione {
   font-size: 12px;
   color: var(--text-secondary);
 }
 
-.risultato-antibiotico {
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 20px;
-  background: var(--surface);
-}
-
-.dettagli-antibiotico {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px;
-  margin-top: 16px;
-}
-
-.dettagli-antibiotico .nota {
-  flex-basis: 100%;
-  margin: 0;
-}
-
-.allergia {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px;
-  flex-basis: 100%;
-  margin-top: 4px;
-}
-
-.alternativa-item {
-  font: inherit;
-  font-size: 13px;
-  padding: 4px 10px;
-  border-radius: 999px;
-  border: 1px dashed var(--border-strong);
-  background: var(--surface-2);
-  color: var(--accent-text);
-  cursor: pointer;
-}
-
-/* Profilassi/terapia antibiotica: contenuto di riferimento (schede leggibili), distinto
-   dal calcolatore per farmaco sopra. */
+/* Profilassi/terapia antibiotica: contenuto di riferimento (schede leggibili). */
 .riquadro-antibiotici {
   margin-bottom: 24px;
 }
@@ -118,10 +49,5 @@
 @media (min-width: 1024px) {
   #calcolatore-antibiotici {
     max-width: 1120px;
-  }
-
-  /* nelle due colonne il margine sotto la lista/risultato lo da' il gap */
-  #calcolatore-antibiotici .lista-antibiotici {
-    margin-bottom: 0;
   }
 }
