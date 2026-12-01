@@ -47,6 +47,7 @@ export function ProfiloPaziente() {
   return (
     <section id="profilo-paziente">
       <h1>Profilo paziente</h1>
+      <InstallaApp />
       <p className="disclaimer">
         Strumento di supporto, non sostituisce il giudizio clinico. Verificare ogni dose
         prima della somministrazione. Nessun dato paziente viene salvato: il profilo vive
@@ -120,8 +121,6 @@ export function ProfiloPaziente() {
         <button type="button" onClick={handleReset}>
           Azzera profilo
         </button>
-
-        <InstallaApp />
       </form>
 
       <dl id="derivati">

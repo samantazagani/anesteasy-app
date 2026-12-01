@@ -1,11 +1,18 @@
-/* Verde acceso pieno (quello di "AVVIA" in SemmyTimer): deve staccarsi dal viola di "Azzera profilo" */
+/* Verde acceso pieno (quello di "AVVIA" in SemmyTimer): in cima alla pagina, deve staccarsi
+   dal viola del resto. Pulsante e riquadro iPhone hanno lo stesso aspetto. */
+button.installa-bottone,
+.installa-istruzioni {
+  width: 100%;
+  box-sizing: border-box;
+  background: #4ade80;
+  color: var(--bg);
+  box-shadow: 0 0 20px rgba(74, 222, 128, 0.5);
+}
+
 button.installa-bottone {
   padding: 14px 16px;
   font-size: 17px;
   font-weight: 700;
-  background: #4ade80;
-  color: var(--bg);
-  box-shadow: 0 0 20px rgba(74, 222, 128, 0.5);
 }
 
 button.installa-bottone:hover {
@@ -14,7 +21,10 @@ button.installa-bottone:hover {
 
 .installa-istruzioni {
   margin: 0;
-  font-size: 14px;
+  padding: 14px 16px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.45;
   text-align: center;
-  color: var(--text-secondary);
 }
