@@ -1,0 +1,16 @@
+button.installa-bottone {
+  background: transparent;
+  border: 1px solid var(--accent-border);
+  color: var(--accent-text);
+}
+
+button.installa-bottone:hover {
+  background: var(--accent-soft);
+}
+
+.installa-istruzioni {
+  margin: 0;
+  font-size: 14px;
+  text-align: center;
+  color: var(--text-secondary);
+}

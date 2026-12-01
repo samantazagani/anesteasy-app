@@ -4,6 +4,7 @@ import { calcolaEtaDecimale } from '../lib/etaConversione'
 import { categoriaEta } from '../lib/categoriaEta'
 import { etaFertileEuristica } from '../lib/ostetriciaSblocco'
 import { BadgeProfilo } from '../components/BadgeProfilo.jsx'
+import { InstallaApp } from '../components/InstallaApp.jsx'
 import '../App.css'
 
 export function ProfiloPaziente() {
@@ -119,6 +120,8 @@ export function ProfiloPaziente() {
         <button type="button" onClick={handleReset}>
           Azzera profilo
         </button>
+
+        <InstallaApp />
       </form>
 
       <dl id="derivati">
